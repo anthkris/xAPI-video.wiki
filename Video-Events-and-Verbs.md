@@ -1,0 +1,3 @@
+I wanted to make it clear that these snippets currently represent a proof-of-concept using a single function to generate statements. There is more work to do in creating other statement functions that better reflect the user's action on the video. The [xAPI Video Community of Practice](https://docs.google.com/document/d/14xRckVtlIbT-aUtGAKH5Uy5JpEjJRnI9rHIrHEFQPfY/edit#heading=h.glwekxjqreee) has a list of verbs and of events that would need tracking for a video.
+
+From this list, we can see that more statements and more descriptive statements are possible and may be desirable when trying to really understand what a user is doing with a video.
